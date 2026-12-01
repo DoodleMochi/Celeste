@@ -27,7 +27,7 @@ To help keep things organized within these limitations, I intend to make the man
 This means a total of 45 pages, which is... a lot, but it's at least less than 99. Recommendations on alternative organization schemes are welcome. Note that each type will be color-coded and grouped together, so it should at least be usable.
 
 ### Guaranteed features at final release:
-- All listings will include the buy and sell values of each item
+- All listings will include the sell value of each item
 #### Bugs, fish, and sea creatures:
 - Rarity
 - Active times
