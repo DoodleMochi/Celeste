@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nc_page
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="1.2.1"
+	xmlns="http://www.nintendo.co.jp/sdd/2010/page">
+	<head>
+		<create user="" host="" date="2026-12-06T21:20:58.0189103-05:00" source="" />
+		<title />
+		<comment />
+		<generator name="NW4C ManualEditor Core" version="1.2.0.1" />
+	</head>
+	<body>
+		<ncpg>
+			<header />
+			<category />
+			<paneSet>
+				<pane kind="TextBox" name="__BUG_DESC">
+					<basePositionType x="Left" y="Top" />
+					<translate x="8" y="55" z="0" />
+					<rotate x="0" y="0" z="0" />
+					<scale x="1" y="1" />
+					<size x="304" y="81" />
+					<textBox font="cbf_std" autoWidthAdjust="true">
+						<fontSize x="16.666666" y="20" />
+						<text>$$[START_REG]-$$[END_REG]$$[PEAK_STR]
+$$[BUG_LOCATION]</text>
+						<topColor r="60" g="60" b="60" a="255" />
+						<bottomColor r="60" g="60" b="60" a="255" />
+						<positionType x="Left" y="Top" />
+						<material name="__BUG_DESC">
+							<texMap imageName="end-of-text1" imageNameLeft="" imageNameRight="" stereoEnabled="false" />
+						</material>
+						<texEnabled>false</texEnabled>
+						<texLayoutPosition>RightBottom</texLayoutPosition>
+						<texOffsetLeft>0</texOffsetLeft>
+						<texOffsetRight>0</texOffsetRight>
+						<texOffsetTop>0</texOffsetTop>
+						<texOffsetBottom>0</texOffsetBottom>
+					</textBox>
+				</pane>
+				<pane kind="TextBox" name="__BUG_MONTHS">
+					<basePositionType x="Left" y="Top" />
+					<translate x="8" y="146" z="0" />
+					<rotate x="0" y="0" z="0" />
+					<scale x="1" y="1" />
+					<size x="304" y="41" />
+					<textBox font="cbf_std" autoWidthAdjust="true">
+						<fontSize x="16.666666" y="20" />
+						<text>$[M1]$[M2]$[M3]$[M4]$[M5]$[M6]$[M7]$[M8]$[M9]$[M10]$[M11]$[M12]$[Tor]</text>
+						<topColor r="60" g="60" b="60" a="255" />
+						<bottomColor r="60" g="60" b="60" a="255" />
+						<positionType x="Left" y="Top" />
+						<material name="__BUG_MONTHS">
+							<texMap imageName="end-of-text2" imageNameLeft="" imageNameRight="" stereoEnabled="false" />
+						</material>
+						<texEnabled>false</texEnabled>
+						<texLayoutPosition>RightBottom</texLayoutPosition>
+						<texOffsetLeft>0</texOffsetLeft>
+						<texOffsetRight>0</texOffsetRight>
+						<texOffsetTop>0</texOffsetTop>
+						<texOffsetBottom>0</texOffsetBottom>
+					</textBox>
+				</pane>
+				<pane kind="Window" name="Frame_00">
+					<basePositionType x="Left" y="Top" />
+					<translate x="7" y="8" z="0" />
+					<rotate x="0" y="0" z="0" />
+					<scale x="1" y="1" />
+					<size x="304" y="32" />
+					<window>
+						<frameEnabled>false</frameEnabled>
+						<content>
+							<vtxColLT r="185" g="166" b="131" a="255" />
+							<vtxColRT r="185" g="166" b="131" a="255" />
+							<vtxColLB r="185" g="166" b="131" a="255" />
+							<vtxColRB r="185" g="166" b="131" a="255" />
+							<material name="Frame_00C " />
+						</content>
+						<contentInflation l="0" r="0" t="0" b="0" />
+					</window>
+				</pane>
+				<pane kind="TextBox" name="__BUG_TITLE">
+					<basePositionType x="Left" y="Top" />
+					<translate x="14" y="8" z="0" />
+					<rotate x="0" y="0" z="0" />
+					<scale x="1" y="1" />
+					<size x="288" y="32" />
+					<textBox font="cbf_std" autoWidthAdjust="true">
+						<fontSize x="18.3333321" y="22" />
+						<text>$$[Title]</text>
+						<topColor r="60" g="60" b="60" a="255" />
+						<bottomColor r="60" g="60" b="60" a="255" />
+						<positionType x="Left" y="Top" />
+						<material name="__BUG_TITLE">
+							<texMap imageName="$$[BUG_IMAGE]" imageNameLeft="" imageNameRight="" stereoEnabled="false" />
+						</material>
+						<texEnabled>true</texEnabled>
+						<texLayoutPosition>LeftTop</texLayoutPosition>
+						<texOffsetLeft>0</texOffsetLeft>
+						<texOffsetRight>7</texOffsetRight>
+						<texOffsetTop>0</texOffsetTop>
+						<texOffsetBottom>0</texOffsetBottom>
+					</textBox>
+				</pane>
+				<pane kind="TextBox" name="__BUG_PRICE">
+					<basePositionType x="Left" y="Top" />
+					<translate x="8" y="197" z="0" />
+					<rotate x="0" y="0" z="0" />
+					<scale x="1" y="1" />
+					<size x="304" y="20" />
+					<textBox font="cbf_std" autoWidthAdjust="true">
+						<fontSize x="16.666666" y="20" />
+						<text>$$[PRICE]</text>
+						<topColor r="60" g="60" b="60" a="255" />
+						<bottomColor r="60" g="60" b="60" a="255" />
+						<positionType x="Left" y="Top" />
+						<material name="__BUG_PRICE">
+							<texMap imageName="20200510010236!Bell_Bag_WW_Sprite" imageNameLeft="" imageNameRight="" stereoEnabled="false" />
+						</material>
+						<texEnabled>true</texEnabled>
+						<texLayoutPosition>LeftTop</texLayoutPosition>
+						<texOffsetLeft>0</texOffsetLeft>
+						<texOffsetRight>0</texOffsetRight>
+						<texOffsetTop>0</texOffsetTop>
+						<texOffsetBottom>0</texOffsetBottom>
+					</textBox>
+				</pane>
+			</paneSet>
+			<paneHierarchy>
+				<paneTree name="RootPane">
+					<paneTree name="__BUG_DESC" />
+					<paneTree name="__BUG_MONTHS" />
+					<paneTree name="Frame_00" />
+					<paneTree name="__BUG_TITLE" />
+					<paneTree name="__BUG_PRICE" /></paneTree>
+			</paneHierarchy>
+			<screenSetting origin="Normal">
+				<layoutSize x="320" y="227" />
+				<screenBottomMargin>10</screenBottomMargin>
+				<backGround>
+					<color r="255" g="255" b="255" a="255" />
+				</backGround>
+				<stereo parallaxRatio="0.6" />
+				<grid thickLineInterval="32" thinDivisionNum="4" visible="false" moveMethod="Grid">
+					<color r="128" g="128" b="64" a="128" />
+				</grid>
+				<guide visible="false" snapEnalbed="false">
+					<position x="0" y="0" />
+					<size x="8" y="8" />
+					<color r="0" g="128" b="0" a="64" />
+				</guide>
+				<maxEqualCharSpace>2</maxEqualCharSpace>
+				<textBoxCounter>4</textBoxCounter>
+			</screenSetting>
+			<textureFile imagePath="../../../end-of-text1.tga" />
+			<textureFile imagePath="../../../end-of-text2.tga" />
+			<textureFile imagePath="C:/Users/barate3/Downloads/20200510010236!Bell_Bag_WW_Sprite.tga" />
+			<textureFile imagePath="../../../[BUG_IMAGE].tga" />
+			<fontFile path="cbf_std.bcfnt" />
+		</ncpg>
+	</body>
+</nc_page>
